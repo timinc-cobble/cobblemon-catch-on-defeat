@@ -11,6 +11,10 @@ allprojects {
     apply(plugin = "java")
     apply(plugin = "org.jetbrains.kotlin.jvm")
 
+    kotlin {
+        jvmToolchain(21)
+    }
+
     version = "${project.property("modCobblemonVersion")}-${project.property("modMyVersion")}"
     group = project.property("maven_group") as String
 
